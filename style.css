@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #e6f0f5;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.card {
+  display: flex;
+  max-width: 1000px;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* LEFT */
+.form-section {
+  background: #fff;
+  padding: 30px;
+  flex: 1;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.input-group {
+  display: flex;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin: 10px 0 20px;
+  overflow: hidden;
+}
+
+.input-group span {
+  background: #d4e157;
+  padding: 10px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-group {
+  margin: 20px 0;
+}
+
+.radio-group label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: #d4e157;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+/* RIGHT */
+.result-section {
+  background: #0f2a36;
+  color: #fff;
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-card {
+  background: #123746;
+  padding: 20px;
+  border-radius: 10px;
+  border-top: 4px solid #d4e157;
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  color: #d4e157;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .result-section {
+    border-radius: 0 0 20px 20px;
+  }
+}

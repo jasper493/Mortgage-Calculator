@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Mortgage repayment calculator</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+</head>
+<body>
+<main>
+  <div class="container form">
+    <div class="form heading">
+      <h1>Mortgage Calculator</h1>
+      <button id="clear-btn" type="button" aria-label="clear all form inputs">Clear All</button>
+    </div>
+    <form action="" aria-labelledby="mortgage-form-heading">
+      <label for="mortgage-amount">Mortgage Amount</label>
+      <div class="input-with-symbol">
+        <div class="pound-symbol-container" aria-hidden="true">
+          <input type="number" class="mortgage-amount" id="mortgage-amount" name="mortgage-amount" inputmode="decimal" aria-required="true" aria-describedby="mortgage-amount-desc">
+          <span class="pound-symbol">$</span>
+        </div>
+        <div id="mortgage-amount-desc" class="sr-only">Enter the mortgage amount in pounds</div>
+      </div>
+      <div class="input-container">
+        <div>
+          <label for="mortgage-term">Mortgage Term</label>
+          <div class="input-with-symbol">
+            <input type="number" class="mortgage-term"  id="mortgage-term" name="mortgage-term" inputmode="numeric" aria-required="true" aria-describedby="mortgage-term-desc">
+            <span class="term-symbol" aria-hidden="true">years</span>
+          </div>
+          <div id="mortgage-term-desc" class="sr-only">Enter the mortgage term in years</div>
+        </div>
+        <div>
+          <label for="interest-rate">Interest Rate</label>
+          <div class="input-with-symbol">
+            <input type="number" class="interest-rate" id="interest-rate" name="interest-rate" step="0.01" inputmode="decimal" aria-required="true" aria-describedby="interest-rate-desc">
+            <span class="rate-symbol" aria-hidden="true">%</span>
+          </div>
+          <div id="interest-rate-desc" class="sr-only">Enter the interest rate as a percentage</div>
+        </div>
+      </div>
+
+      <div class="input-container" role="radiogroup" aria-labelledby="mortgage-type-label">
+        <label for="mortgage-type-label">Mortgage Type</label>
+        <div class="radio-option">
+          <input type="radio" name="mortgage-type" id="repayment" value="repayment" aria-checked="false">
+          <label for="repayment">Repayment</label>
+        </div>
+
+        <div class="radio-option">
+          <input type="radio" name="mortgage-type" id="interest-only" value="interest-only" aria-checked="false">
+          <label for="interest-only">Interest Only</label>
+        </div>
+      </div>
+
+      <button type="submit" id="submit-btn" class="submit-btn" aria-label="calculate mortgage repayments">
+        <svg xmins="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" role="presentation" aria-hidden="true">
+          <path fill="#133041" d="m18.75 2.25H5.25a1.5 1.5 0 0 0 1.5 1.5v16.5a1.5 1.5 0 0 0 1.5 1.5h13.5a1.5 1.5 0 0
+          0 1.5 1.5V3.75a1.5 1.5 0 0 0"
+        </svg>
+      </button>
+      
+    </form>
+  </div>
+</main>
+  <!-- Mortgage Calculator
+  Clear All
+
+  Mortgage Amount
+
+  Mortgage Term
+
+  Interest Rate
+
+  Mortgage Type
+  Repayment
+  Interest Only
+
+  Calculate Repayments-->
+
+  <!-- Empty results start -->
+
+  <!-- Results shown here
+
+  Complete the form and click “calculate repayments” to see what 
+  your monthly repayments would be. -->
+
+  <!-- Empty results end -->
+
+  <!-- Completed results start -->
+
+  <!-- Your results
+
+  Your results are shown below based on the information you provided. 
+  To adjust the results, edit the form and click “calculate repayments” again.
+
+  Your monthly repayments
+
+  Total you'll repay over the term -->
+
+  <!-- Completed results end -->
+  
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+</body>
+</html>

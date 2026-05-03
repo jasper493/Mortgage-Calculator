@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mortgage Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <!-- LEFT SIDE -->
+    <div class="form-section">
+      <div class="header">
+        <h2>Mortgage Calculator</h2>
+        <button id="clearBtn">Clear All</button>
+      </div>
+
+      <label>Mortgage Amount</label>
+      <div class="input-group">
+        <span>£</span>
+        <input type="number" id="amount" placeholder="300000">
+      </div>
+
+      <div class="row">
+        <div>
+          <label>Mortgage Term</label>
+          <div class="input-group">
+            <input type="number" id="years" value="25">
+            <span>years</span>
+          </div>
+        </div>
+
+        <div>
+          <label>Interest Rate</label>
+          <div class="input-group">
+            <input type="number" id="rate" step="0.01" value="5.25">
+            <span>%</span>
+          </div>
+        </div>
+      </div>
+
+      <label>Mortgage Type</label>
+      <div class="radio-group">
+        <label>
+          <input type="radio" name="type" value="repayment" checked>
+          Repayment
+        </label>
+        <label>
+          <input type="radio" name="type" value="interest">
+          Interest Only
+        </label>
+      </div>
+
+      <button id="calculateBtn">Calculate Repayments</button>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="result-section" id="resultBox">
+      <div id="emptyState">
+        <h3>Results shown here</h3>
+        <p>Complete the form and click calculate.</p>
+      </div>
+
+      <div id="result" class="hidden">
+        <h3>Your results</h3>
+
+        <div class="result-card">
+          <p>Your monthly repayments</p>
+          <h1 id="monthly">£0.00</h1>
+
+          <hr/>
+
+          <p>Total you'll repay</p>
+          <h4 id="total">£0.00</h4>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
